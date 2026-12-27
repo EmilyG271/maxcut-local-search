@@ -1,0 +1,19 @@
+name: C++ smoke tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build benchmark and smoke tests
+        run: |
+          mkdir -p build
+          g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic src/maxcut.cpp src/benchmark.cpp -o build/maxcut
+          g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Isrc src/maxcut.cpp tests/smoke.cpp -o build/maxcut_smoke
+      - name: Run deterministic fixture checks
+        run: ./build/maxcut_smoke

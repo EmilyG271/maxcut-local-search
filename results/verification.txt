@@ -1,0 +1,3 @@
+Weighted cycle: flip = 6, epsilon = 6, KL trials 6 -> 5 -> 10 and commits 10.
+160 epsilon-zero paths match flip exactly.
+240 scaling checks preserve paths, partitions, and cut fractions.

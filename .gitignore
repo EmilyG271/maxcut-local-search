@@ -1,0 +1,12 @@
+/build/
+/data/gset/
+/data/small/
+/data/size/
+/data/density/
+/data/weights/
+/reproduced*/
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.zip

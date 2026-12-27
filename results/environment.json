@@ -1,0 +1,8 @@
+{
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "os": "Windows 10.0.26300",
+  "compiler": "g++ (tdm64-1) 9.2.0",
+  "options": "-std=c++17 -O2 -DNDEBUG -Wall -Wextra -Wpedantic",
+  "timer": "QueryPerformanceCounter",
+  "repetitions": 3
+}

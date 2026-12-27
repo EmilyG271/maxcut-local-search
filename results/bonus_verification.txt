@@ -1,0 +1,2 @@
+Weighted path: greedy cuts 1001 in order 1,2,3,4 and reaches the optimum 2001 in order 1,4,3,2. Empty graph also passed.
+Produced 2460 validated results from 123 configurations and 7380 timed solves.

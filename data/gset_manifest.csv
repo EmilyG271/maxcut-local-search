@@ -1,0 +1,10 @@
+instance_id,suite,variant,graph_seed,path,n,m,total_weight,reference_cut
+gset_G1,gset,G1,0,gset/G1.txt,800,19176,19176,11624
+gset_G2,gset,G2,0,gset/G2.txt,800,19176,19176,11620
+gset_G3,gset,G3,0,gset/G3.txt,800,19176,19176,11622
+gset_G14,gset,G14,0,gset/G14.txt,800,4694,4694,3064
+gset_G15,gset,G15,0,gset/G15.txt,800,4661,4661,3050
+gset_G16,gset,G16,0,gset/G16.txt,800,4672,4672,3052
+gset_G22,gset,G22,0,gset/G22.txt,2000,19990,19990,13359
+gset_G23,gset,G23,0,gset/G23.txt,2000,19990,19990,13344
+gset_G24,gset,G24,0,gset/G24.txt,2000,19990,19990,13337
